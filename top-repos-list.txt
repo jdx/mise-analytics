@@ -11,10 +11,11 @@ jdx/usage
 jdx/mr-boxington
 jdx/pitchfork
 jdx/mise-action
-jdx/jactionlint
+jdx/arbitre
 jdx/demand
 jdx/packslip
 jdx/communique
 jdx/pklr
+jdx/jactionlint
 jdx/tak
 jdx/ruby
