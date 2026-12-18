@@ -10,8 +10,8 @@ jdx/hk
 jdx/usage
 jdx/mr-boxington
 jdx/pitchfork
-jdx/mise-action
 jdx/arbitre
+jdx/mise-action
 jdx/demand
 jdx/packslip
 jdx/communique
