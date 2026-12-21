@@ -7,8 +7,8 @@ jdx/mise
 jdx/fnox
 aubepkg/aube
 jdx/hk
-jdx/usage
 jdx/mr-boxington
+jdx/usage
 jdx/pitchfork
 jdx/arbitre
 jdx/mise-action
@@ -18,3 +18,4 @@ jdx/communique
 jdx/pklr
 jdx/tak
 jdx/ruby
+jdx/jdix
