@@ -14,8 +14,7 @@ jdx/arbitre
 jdx/mise-action
 jdx/demand
 jdx/packslip
+jdx/jdix
 jdx/communique
-jdx/pklr
 jdx/tak
 jdx/ruby
-jdx/jdix
