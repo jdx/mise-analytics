@@ -13,8 +13,8 @@ jdx/pitchfork
 jdx/arbitre
 jdx/mise-action
 jdx/demand
-jdx/packslip
 jdx/jdix
+jdx/packslip
 jdx/communique
 jdx/tak
 jdx/ruby
