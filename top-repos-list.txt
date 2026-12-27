@@ -12,8 +12,8 @@ jdx/usage
 jdx/pitchfork
 jdx/arbitre
 jdx/mise-action
-jdx/demand
 jdx/jdix
+jdx/demand
 jdx/packslip
 jdx/communique
 jdx/tak
