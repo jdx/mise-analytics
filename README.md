@@ -6,8 +6,8 @@
 
 | Project | Competitor | Expected Crossover | Days Until | lead gain (stars/day) |
 | --- | --- | --- | --- | --- |
-| mise | brew | 2028-05-05 | 491 | 26.6 |
-| aube | berry | 2035-04-05 | 3016 | 2.0 |
+| mise | brew | 2028-05-03 | 487 | 26.8 |
+| aube | berry | 2035-06-09 | 3080 | 2.0 |
 
 <!-- END upcoming-crossovers -->
 
@@ -47,11 +47,10 @@
 
 <!-- START fastest-growing -->
 
-Data window: 2026-12-02 → 2026-12-31 (UTC)
+Data window: 2026-12-03 → 2027-01-01 (UTC)
 
 | Date | mise | jdix | mr-boxington | arbitre | fnox |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-02 | — | — | — | — | — |
 | 2026-12-03 | — | — | — | — | — |
 | 2026-12-04 | — | — | — | — | — |
 | 2026-12-05 | 36,820 | — | 910 | — | 2,451 |
@@ -81,11 +80,12 @@ Data window: 2026-12-02 → 2026-12-31 (UTC)
 | 2026-12-29 | 37,580 (+47) | 285 (+4) | 1,149 (+5) | 562 (+13) | 2,539 (+3) |
 | 2026-12-30 | 37,622 (+42) | 286 (+1) | 1,152 (+3) | 571 (+9) | 2,557 (+18) |
 | 2026-12-31 | 37,650 (+28) | 287 (+1) | 1,154 (+2) | 576 (+5) | 2,566 (+9) |
+| 2027-01-01 | 37,687 (+37) | 292 (+5) | 1,159 (+5) | 580 (+4) | 2,569 (+3) |
 
-- `mise` grew by +830 stars
-- `jdix` grew by +260 stars
-- `mr-boxington` grew by +244 stars
-- `arbitre` grew by +172 stars
-- `fnox` grew by +115 stars
+- `mise` grew by +867 stars
+- `jdix` grew by +265 stars
+- `mr-boxington` grew by +249 stars
+- `arbitre` grew by +176 stars
+- `fnox` grew by +118 stars
 
 <!-- END fastest-growing -->
